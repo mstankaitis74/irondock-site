@@ -30,4 +30,6 @@ Irondock website, served by GitHub Pages at https://irondock.dev.
 
 ## Google Play links
 
-The Beatsy and Žalias KET pages (both languages) start with a block that says the app is in development. When an app is published, replace the `<span class="button button--soon">` in that block with `<a class="button" href="https://play.google.com/store/apps/details?id=…">Get it on Google Play</a>` (`Atsisiųsti iš Google Play` on the Lithuanian page) and delete the paragraph under it; the comment in the block says the same.
+Beatsy links to https://play.google.com/store/apps/details?id=app.irondock.beatsy (both languages, since 2026-12-11).
+
+The Žalias KET pages (both languages) start with a block that says the app is in development. When an app is published, replace the `<span class="button button--soon">` in that block with `<a class="button" href="https://play.google.com/store/apps/details?id=…">Get it on Google Play</a>` (`Atsisiųsti iš Google Play` on the Lithuanian page) and delete the paragraph under it; the comment in the block says the same.
