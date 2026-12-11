@@ -421,6 +421,14 @@ body:not([data-berth="0"]) .berth[aria-current="page"] strong { text-decoration:
 .button { display: inline-block; padding: 14px 22px; border-radius: 14px; background: var(--accent); color: var(--ink);
           font-weight: 700; text-decoration: none; }
 .button:hover { filter: brightness(1.08); }
+/* The button that gets an app (a store link or a file): an arrow, a glow like the berth lamps and a small lift. */
+.download a.button { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; font-size: 17px;
+                     box-shadow: 0 8px 24px rgba(255,138,122,.3); transition: transform .15s, box-shadow .15s, filter .15s; }
+.download a.button::before { content: ""; flex: none; width: 20px; height: 20px; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 11l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 11l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center / contain no-repeat; }
+.download a.button:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(255,138,122,.42); }
+.download a.button:active { transform: none; }
 /* Where a store link will be: the app is still being made, so this is a label, not a link. */
 .button--soon { background: none; color: var(--text); border: 1px dashed var(--card-edge); cursor: default; }
 .button--soon:hover { filter: none; }
